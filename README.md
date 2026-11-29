@@ -26,25 +26,25 @@ Reusable [Agent Skills](https://agentskills.io/) for coding agents. Install into
 From another project:
 
 ```bash
-npx skills add mengtaoxin/agent-kit
+npx skills add smtsh/agent-kit
 ```
 
 Install one skill only:
 
 ```bash
-npx skills add mengtaoxin/agent-kit --skill react-best-practices
+npx skills add smtsh/agent-kit --skill react-best-practices
 ```
 
 Install globally (user-level):
 
 ```bash
-npx skills add mengtaoxin/agent-kit -g
+npx skills add smtsh/agent-kit -g
 ```
 
 List skills in this repo without installing:
 
 ```bash
-npx skills add mengtaoxin/agent-kit -l
+npx skills add smtsh/agent-kit -l
 ```
 
 ## Layout
